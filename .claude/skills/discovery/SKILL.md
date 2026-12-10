@@ -13,7 +13,7 @@ The workflow rules (folder layout, frontmatter, resuming) live in the root `CLAU
 
 ## Steps
 
-1. **Locate or create.** Derive a kebab-case feature name from the argument and confirm it with the user. If `specs/<feature>/Discovery/discovery.md` exists, read it and resume at its `## Open questions` (go to step 3). Otherwise create the folder and the document from [TEMPLATE.md](TEMPLATE.md) with `status: in-progress`.
+1. **Locate or create.** Derive a feature name from the argument, `<n>-<kebab-case>` with the next free index (see the root `CLAUDE.md`), and confirm it with the user. When the argument already names an existing `specs/<n>-…` folder, use that one. If `specs/<feature>/Discovery/discovery.md` exists, read it and resume at its `## Open questions` (go to step 3). Otherwise create the folder and the document from [TEMPLATE.md](TEMPLATE.md) with `status: in-progress`.
    _Done when_: the document exists and you know where in it you stand.
 
 2. **Gather facts.** Read what already exists before asking anything: material the user hands you (copy it into `Discovery/` and list it under `## Assets`), the legacy application in `OLD/`, and other features under `specs/`. Dispatch an Explore subagent for wide sweeps. Facts are your job; the user answers only what you cannot look up.

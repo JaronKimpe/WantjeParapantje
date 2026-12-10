@@ -20,7 +20,7 @@ flowchart LR
 
 ```
 specs/
-  <feature-name>/            kebab-case, e.g. online-ordering
+  <n>-<feature-name>/        index + kebab-case, e.g. 1-modernization, 2-online-ordering
     Discovery/
       discovery.md           the phase document
       <assets>               everything else the phase used or made: source docs, screenshots, notes
@@ -29,6 +29,8 @@ specs/
       prototypes/*.html      UI prototypes, one self-contained file per screen or flow
       <assets>
 ```
+
+**Feature names** start with an index so `specs/` sorts in order of creation: take the highest index already in `specs/` and add one (the first feature is `1-…`). The index is part of the name everywhere: folder, `feature:` frontmatter, and the `/discovery` and `/design` arguments. It never changes after creation, even when features are dropped.
 
 `specs/` holds this workflow. `openspec/` is the separate OpenSpec tooling described in `README.md`.
 
