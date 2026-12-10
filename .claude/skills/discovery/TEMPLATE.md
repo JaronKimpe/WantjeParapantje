@@ -25,6 +25,22 @@ updated: YYYY-MM-DD
 
 <How it works today, including workarounds. Add a Mermaid flowchart of the current process when there is one.>
 
+## Requirements from the brief
+
+<One row per statement in the brief that asks for, decides or excludes something. `n/a` with a reason when there is no written brief.>
+
+| # | Requirement | Source | Covered in |
+| - | ----------- | ------ | ---------- |
+|   |             |        |            |
+
+## Existing faults and crashes
+
+<Every fault and crash in the behaviour this feature replaces or changes. `n/a` with a reason when there is none.>
+
+| # | Type (fault / crash) | What happens today | Source | What the new version does |
+| - | -------------------- | ------------------ | ------ | ------------------------- |
+|   |                      |                    |        |                           |
+
 ## Desired outcome
 
 <What is different for the users and the business once this feature exists.>
@@ -64,7 +80,7 @@ updated: YYYY-MM-DD
 
 ## Open questions
 
-- [ ] <question> (owner)
+- [ ] <question> (owner). Recommended: <answer>
 
 ## Q&A log
 
