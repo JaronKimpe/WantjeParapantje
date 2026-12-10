@@ -1,0 +1,68 @@
+=====================================================================
+  HANDLEIDING WEBSITE NACHO AVERAGE TACO
+  voor Chantal (en Sammy)
+  geschreven door Kevin, september 2016
+  versie 2.1 - ALTIJD DEZE VERSIE GEBRUIKEN, de vorige klopt niet meer
+=====================================================================
+
+Chantal, hier staat alles in wat je moet weten om de website zelf bij te
+houden. Als er iets niet lukt: bel mij (0499 00 00 01), maar liefst niet
+tijdens de match.
+
+
+1. INLOGGEN
+-----------
+Ga naar www.nachoaveragetaco.be/Admin_Oud.aspx en typ het paswoord
+taco123. Het paswoord staat ook op de post-it aan de kassa.
+
+
+2. PRIJZEN AANPASSEN
+--------------------
+- Klik in de admin op "Prijzen".
+- Je ziet een lijst met alle producten en hun prijs.
+- Typ de nieuwe prijs zoals hij op het krijtbord staat, dus MET btw,
+  met een komma. Bijvoorbeeld: 8,50
+- Klik op "Prijzen opslaan".
+- De website rekent alles zelf om. Je moet niks met btw doen.
+
+
+3. EEN PRODUCT VAN DE KAART HALEN
+---------------------------------
+- Klik in de admin op "Producten".
+- Zet het vinkje "Actief" uit.
+- Het product verdwijnt meteen van de website.
+- NIET verwijderen! Dan zijn de oude bestellingen weg.
+
+
+4. OPENINGSUREN AANPASSEN
+-------------------------
+- Klik in de admin op "Instellingen".
+- Pas het veld "Openingsuren" aan.
+- De uren worden automatisch aangepast op alle pagina's (home, menu,
+  contact).
+
+
+5. BESTELLINGEN VIA DE WEBSITE
+------------------------------
+- Mensen vullen het formulier in op de contactpagina.
+- Je krijgt een mail op rocky.tacos@hotmail.com en je belt de klant terug.
+- Elke bestelling komt 1 keer binnen. Als je er 2 ziet, heeft de klant
+  2 keer op de knop gedrukt.
+
+
+6. VASTE KLANTEN
+----------------
+Vaste klanten krijgen 15% korting. Dat rekent het programma automatisch
+uit (dat zit in NachoLogic, niet aankomen). Een nieuwe vaste klant
+toevoegen: stuur mij zijn gsm-nummer, dan zet ik hem erbij.
+
+
+7. ALS DE SITE PLAT LIGT
+------------------------
+- Server NIET herstarten.
+- Bel Kevin.
+- Zet ondertussen een bordje aan de deur: "bestellen via 056 00 00 00".
+
+
+Succes!
+Kevin

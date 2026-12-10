@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8" /><title>Object reference not set to an instance of an object.</title>
+<style>
+ body {font-family:"Verdana";font-weight:normal;font-size:.7em;color:black;background:white;margin:0}
+ p {font-family:"Verdana";font-weight:normal;color:black;margin-top:-5px}
+ b {font-family:"Verdana";font-weight:bold;color:black;margin-top:-5px}
+ H1 { font-family:"Verdana";font-weight:normal;font-size:18pt;color:red }
+ H2 { font-family:"Verdana";font-weight:normal;font-size:14pt;color:maroon }
+ pre {font-family:"Lucida Console";font-size: .9em}
+ .marker {font-weight: bold; color: black;text-decoration: none;}
+ .version {color: gray;}
+ .error {margin-bottom: 10px;}
+ table {background-color:#ffffcc;width:100%}
+ .inner {padding:10px}
+</style></head>
+<body bgcolor="white">
+<div style="background:#222;color:#eee;font:12px Arial;padding:6px 10px;border-bottom:3px solid #888">
+  GEARCHIVEERDE KOPIE &middot; opgeslagen door Zora op 14/10/2026 &middot; <b>http://www.nachoaveragetaco.be/Menu.aspx?cat=desserts</b> &middot; links werken niet, het is een kopie</div>
+<div class="inner">
+<span><H1>Server Error in '/' Application.<hr width=100% size=1 color=silver></H1>
+<h2> <i>Object reference not set to an instance of an object.</i> </h2></span>
+<b> Description: </b>An unhandled exception occurred during the execution of the current web request. Please review the stack trace for more information about the error and where it originated in the code.
+<br><br>
+<b> Exception Details: </b>System.NullReferenceException: Object reference not set to an instance of an object.<br><br>
+<b>Source Error:</b> <br><br>
+<table><tr><td><pre>
+Line 30:         End If
+Line 31:
+<font color=red>Line 32:         lblTitel.Text = categorie("Naam").ToString()
+</font>Line 33:
+Line 34:         Dim producten As DataTable = DB.Query("SELECT * FROM Product WHERE CategorieId = " &amp; catId &amp; " ORDER BY Volgorde")</pre></td></tr></table>
+<br>
+<b> Source File: </b> C:\inetpub\wwwroot\nacho\Menu.aspx.vb<b> &nbsp;&nbsp; Line: </b> 32
+<br><br>
+<b>Stack Trace:</b> <br><br>
+<table><tr><td><pre>
+[NullReferenceException: Object reference not set to an instance of an object.]
+   Menu.Page_Load(Object sender, EventArgs e) in C:\inetpub\wwwroot\nacho\Menu.aspx.vb:32
+   System.Web.Util.CalliHelper.EventArgFunctionCaller(IntPtr fp, Object o, Object t, EventArgs e) +14
+   System.Web.Util.CalliEventHandlerDelegateProxy.Callback(Object sender, EventArgs e) +35
+   System.Web.UI.Control.OnLoad(EventArgs e) +99
+   System.Web.UI.Control.LoadRecursive() +50
+   System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint) +627
+</pre></td></tr></table>
+<br><hr width=100% size=1 color=silver>
+<b>Version Information:</b>&nbsp;Microsoft .NET Framework Version:4.0.30319; ASP.NET Version:4.8.4465.0
+</div>
+</body></html>
